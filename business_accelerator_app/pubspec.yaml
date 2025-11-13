@@ -1,0 +1,5 @@
+name: business_accelerator_app
+version: 0.1.0
+description: Business Accelerator App
+environment:
+  sdk: '>=2.18.0 <3.0.0'
